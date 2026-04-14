@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Blog preview card</title>
+  </head>
+  <body>
+    <div class="container">
+      <img src="assets/images/illustration-article.svg" class="main-image">
+      <button class="btn">Learning</button>
+      <p class="mini-text">Published 21 Dec 2023</p>
+      <h1 class="main-text">HTML & CSS foundations</h1>
+      <p class="information">These languages are the beackbone of every website, defining structure, content, and presentation</p>
+      <div class="profile">
+        <img src="assets/images/image-avatar.webp" class="avatar">
+        <span class="name">Greg Hooper</span>
+      </div>
+    </div>
+    <script>
+      const card = document.querySelector('.container');
+      const mainBody = document.querySelector('body');
+      const img = document.querySelector('.main-image');
+      const yellowButton = document.querySelector('.btn');
+      const mainAvatar = document.querySelector('.avatar');
+      const personName = document.querySelector('.name');
+      const personProfile = document.querySelector('.profile');
+      const miniText = document.querySelector('.mini-text');
+      const mainText = document.querySelector('.main-text');
+      const information = document.querySelector('.information');
+      img.style.borderRadius = '10px';
+      mainBody.style.display = 'flex';
+      mainBody.style.minHeight = '90vh';
+      mainBody.style.alignItems = 'center';
+      mainBody.style.justifyContent = 'center';
+      mainBody.style.backgroundColor = 'rgb(244, 208, 78)';
+      card.style.backgroundColor = 'white';
+      card.style.alignItems  = 'left';
+      card.style.display = 'flex';
+      card.style.flexDirection = 'column'
+      card.style.width = '400px';
+      card.style.fontFamily = 'sans-serif';
+      card.style.borderRadius = '8px';
+      card.style.boxShadow = '10px 10px black';
+      card.style.border = '1px solid black'
+      card.style.padding = '20px';
+      card.style.gap = '20px';
+      yellowButton.style.width = '100px';
+      yellowButton.style.fontSize = '14px';
+      yellowButton.style.backgroundColor = 'rgb(244, 208, 78)';
+      yellowButton.style.border = 'none';
+      yellowButton.style.borderRadius = '2px';
+      yellowButton.style.padding = '5px';
+      yellowButton.style.fontWeight = 'bold';
+      personProfile.style.display = 'flex';
+      personProfile.style.flexDirection = 'row';
+      personProfile.style.gap = '10px';
+      personProfile.style.alignItems = 'center';
+      mainAvatar.style.width = '40px';
+      personName.style.fontWeight = 'bold';
+      miniText.style.fontSize = '15px';
+      miniText.style.fontWeight = 'semi-bold';
+      mainText.style.fontSize = '25px';
+      information.style.fontSize = '15px'
+      information.style.color = 'grey';
+    </script>
+  </body>
+</html>
